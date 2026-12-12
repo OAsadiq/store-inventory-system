@@ -14,6 +14,6 @@
 
 ## Contact me on
 
-Visit my website [Soft-digitals](https://soft-digitals.com) if you want something similar or you want a full responsive website.
-Twitter [@justs0ft](https://twitter.com/justs0ft)
+Visit my website [Oasadiq](https://oasadiq.vercel.app) if you want something similar or you want a full responsive website.
+Twitter [@justs0ft](https://twitter.com/oasadiq)
 Github [@OAsadiq](https://github.com/OAsadiq)
